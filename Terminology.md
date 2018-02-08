@@ -1,4 +1,4 @@
-# Terminolog
+# Terminology
 
 The table below describes the object types wihch are being used during the anaylysis of the GOAL project. These objects will then be used to check for good code quality.   
 
@@ -14,6 +14,6 @@ The table below describes the object types wihch are being used during the anayl
 | Actions          	| ... then *insert(x)*  	| These are the things which are performed if all the conditions hold. An action can be split up into internal, external, exit, module and submodule actions In this case _insert_ is an example of an action.                                          	|
 | Internal Action  	| ... then *insert(x)*  	| Internal actions are actions which are specified by the GOAL language including: _insert, delete, adopt, drop, cancletimer, starttimer, log, print, sleep, subscribe, unsubscribe_. Depending on the type of action they may have 0 or 1 expression.  	|
 | External Action  	| then *attack(x)*      	| External actions are actions which are specified by the environment and which need to be defined in the act2g file. These can contain any number of expressions as parameters.                                                                        	|
-| Exit Action      	| then *exit-module()*  	| The exit action is used to exit the module. This is one of the actions which is specified within the GOAL grammar.                                                                                                                                    	|
+| Exit Action      	| then *exit-module*  	| The exit action is used to exit the module. This is one of the actions which is specified within the GOAL grammar.                                                                                                                                    	|
 | Submodule Action 	| then *dosubmodule(a)* 	| The submodule action is used to call a submodule. This action also contains any  number of functions to be called with depending on the amount of parameters defined.                                                                                 	|
 | Module Actoins   	| then *domodule(a)*    	| The module actions is used to call a module. This action contains any number of functions to be called with depending on the amount of parameters defined.                                                                                            	|
