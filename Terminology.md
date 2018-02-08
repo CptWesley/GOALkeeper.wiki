@@ -3,7 +3,7 @@
 The table below describes the object types wihch are being used during the anaylysis of the GOAL project. These objects will then be used to check for good code quality.   
 
 
-| Terminology      	| Example               	| Explenation                                                                                                                                                                                                                                           	|
+| Terminology      	| Example               	| Explanation                                                                                                                                                                                                                                           	|
 |------------------	|-----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
 | Condition        	| if  *goal(x)* then    	| A condition are the elements located between the _if_ and _then_ and include but not limited to _bel, a-goal, goal-a, goal, percept and sent_                                                                                                         	|
 | Expression       	| goal(*x(A)*)          	| An Expression can be a function or parameter. They are always located within a condition.                                                                                                                                                             	|
