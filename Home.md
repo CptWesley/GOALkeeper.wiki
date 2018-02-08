@@ -1,1 +1,1 @@
-Welcome to the goal-analyzer wiki!
+# Welcome to the goal-analyzer wiki!
